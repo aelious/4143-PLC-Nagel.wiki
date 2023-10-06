@@ -1,0 +1,5 @@
+Welcome to the 4143-PLC-Nagel wiki!
+
+BEEP BOOP THIS WILL HAVE GO NOTES AND OTHER PLC STUFF. IF YOU'RE HERE, GET OUT! THIS IS PRIVATE >:-(
+
+just kidding :-)
