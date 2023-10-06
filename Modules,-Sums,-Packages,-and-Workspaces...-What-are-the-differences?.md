@@ -1,6 +1,6 @@
 ### Modules
 
-In go, a module is an encapsulation of the dependencies of your main executable file. A go.mod file is necessary in order to run or compile any go file. If you try to run a go file without a go.mod file, you're gonna have a bad time! When creating your module, use go mod init somePath. The go standard seems to have this be a link to the github repo/source where the file will reside.
+In go, a module is an encapsulation of the dependencies of your executable files. A go.mod file is necessary in order to run or compile any go file. If you try to run a go file without a go.mod file, you're gonna have a bad time! When creating your module, use go mod init somePath. The go standard seems to have this be a link to the github repo/source where the file will reside.
 
 ### Sums
 
