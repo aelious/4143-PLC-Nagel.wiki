@@ -8,7 +8,7 @@ A go.sum file is a versioning control tool that provides a checksum so that ever
 
 ### Packages
 
-Every (as far as I know) .go file NEEDS to include a package name. Every file counts as a package. These packages can be coupled or standalone. Your module also needs to include a package name. If you're working on your main executable file, you'll need to call this package main so the compiler knows that this file is an executable. You can have multiple files included in the main package, you just need to be sure that they're given different file names.
+Every (as far as I know) .go file NEEDS to include a package name. Every file counts as a package. These packages can be coupled or standalone. If you're working on your main executable file, you'll need to call this package main so the compiler knows that this file is an executable. You can have multiple files included in the main package, you just need to be sure that they're given different file names.
 
 ### Workspaces
 
