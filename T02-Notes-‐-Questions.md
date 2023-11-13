@@ -160,23 +160,7 @@ code?
 
 27.	How do you write a function with annotated parameters in Python? 
 
-`
-def add_numbers(x: int, y: int) -> int:
-    """
-    Add two numbers and return the result.
-
-    Parameters:
-    - x (int): The first number.
-    - y (int): The second number.
-
-    Returns:
-    int: The sum of x and y.
-    """
-    return x + y
-
-# Accessing function annotations
-print(add_numbers.__annotations__)
-`
+![image](https://github.com/aelious/4143-PLC-Nagel/assets/25186303/1f5210eb-2c8a-41fa-9626-80b8ab0be830)
 
 ***
 
@@ -188,7 +172,12 @@ print(add_numbers.__annotations__)
 
 29.	What is the purpose of a decorator in Python? 
 
-* A decorator is a type of function that can modify another function or method. Example:  
+* A decorator is a type of function that can modify another function or method. 
+
+Example: 
+
+![image](https://github.com/aelious/4143-PLC-Nagel/assets/25186303/2818bf4a-d3fe-4cbf-b983-1b4961c45515)
+
 
 ***
 
@@ -206,7 +195,7 @@ print(add_numbers.__annotations__)
 
 32.	In Python, how can you get a list of all function objects in a module? 
 
-*  
+![image](https://github.com/aelious/4143-PLC-Nagel/assets/25186303/5964a049-8a91-42d6-a43d-f0d26d83e66e)
 
 ***
 
